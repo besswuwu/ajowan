@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AJOWAN 印茴｜官網週年慶 2026 行銷流程規劃</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;600&family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&display=swap');
+
+  :root {
+    --night: #1f2640;
+    --dusk: #3e4a72;
+    --peach: #d98a4e;
+    --peach-soft: #f5e2cf;
+    --gold: #c9a45c;
+    --star: #eef0f4;
+    --cream: #f4f5f8;
+    --ink: #262a3a;
+    --ash: #dde1ea;
+    --muted: #7f879c;
+    --shadow: rgba(31,38,64,0.12);
+
+    /* 字型 */
+    --font-sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    --font-serif: 'Noto Serif TC', serif;
+    --font-en: 'Cormorant Garamond', serif;
+
+    /* 文字顏色層級：標題 > 內文 > 次要 > 弱化 */
+    --text-title: #1f2640;
+    --text-body: #3a4056;
+    --text-sub: #5f6780;
+    --text-faint: #7f879c;
+    --text-accent: #a8622f;
+
+    /* 字級層級 */
+    --fs-h1: clamp(24px, 3vw, 38px);
+    --fs-h2: 18px;   /* 階段名稱 */
+    --fs-h3: 15px;   /* 卡片、表格標題 */
+    --fs-lead: 14px; /* 標題區說明 */
+    --fs-body: 13px; /* 內文、表格 */
+    --fs-sub: 12px;  /* 備註、說明、標籤標題 */
+    --fs-tag: 11px;  /* 標籤 */
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--fs-body);
+    line-height: 1.7;
+    background: var(--cream);
+    color: var(--text-body);
+    min-height: 100vh;
+  }
+
+  /* ── HEADER：週年慶 ── */
+  header {
+    background: linear-gradient(180deg, #2a1d2e 0%, #3a2438 60%, #4b2f40 100%);
+    color: var(--star);
+    padding: 52px 40px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(2px 2px at 12% 24%, rgba(240,197,143,0.8), transparent),
+      radial-gradient(1.5px 1.5px at 30% 62%, rgba(240,197,143,0.5), transparent),
+      radial-gradient(2px 2px at 46% 16%, rgba(240,197,143,0.7), transparent),
+      radial-gradient(1.5px 1.5px at 60% 46%, rgba(240,197,143,0.45), transparent),
+      radial-gradient(1.5px 1.5px at 68% 22%, rgba(240,197,143,0.6), transparent);
+    pointer-events: none;
+  }
+  .ring {
+    position: absolute;
+    right: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 150px;
+    height: 150px;
+  }
+  .header-inner { position: relative; z-index: 1; max-width: 1400px; margin: 0 auto; }
+  .brand-label {
+    font-family: var(--font-en);
+    font-size: var(--fs-sub);
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: var(--font-serif);
+    font-size: var(--fs-h1);
+    font-weight: 300;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
+  }
+  h1 em { font-style: normal; color: #f0c58f; font-weight: 600; }
+  .golden-tagline {
+    margin-top: 20px;
+    display: inline-block;
+    max-width: 820px;
+    background: rgba(201,164,92,0.12);
+    border: 1px solid rgba(201,164,92,0.4);
+    border-left: 3px solid var(--gold);
+    color: var(--star);
+    font-size: var(--fs-lead);
+    font-family: var(--font-serif);
+    letter-spacing: 0.05em;
+    line-height: 1.8;
+    padding: 10px 18px;
+    border-radius: 4px;
+  }
+  .golden-tagline strong { color: #f0c58f; font-weight: 600; }
+  .header-meta {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: var(--fs-body);
+    color: rgba(238,240,244,0.7);
+    letter-spacing: 0.05em;
+  }
+  .header-meta span { display: flex; align-items: center; gap: 6px; }
+  .header-meta strong { color: var(--star); }
+
+  /* ── 四大優惠 ── */
+  .offers { background: #fff; border-bottom: 1px solid var(--ash); padding: 22px 40px; }
+  .offers-inner { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 14px; }
+  .offer {
+    border: 1px solid var(--ash); border-radius: 10px; padding: 14px 16px;
+    background: #fbfbfd; border-top: 3px solid var(--peach);
+  }
+  .offer .no { font-family: var(--font-en); font-size: var(--fs-sub); letter-spacing: 0.3em; color: var(--text-faint); }
+  .offer h3 { font-family: var(--font-serif); font-size: var(--fs-h3); color: var(--text-title); margin: 4px 0 6px; }
+  .offer p { font-size: var(--fs-body); color: var(--text-body); }
+
+  /* ── LEGEND ── */
+  .legend { background: var(--cream); border-bottom: 1px solid var(--ash); padding: 16px 40px; }
+  .legend-inner { max-width: 1400px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+  .legend-title { font-size: var(--fs-sub); letter-spacing: 0.15em; color: var(--text-sub); font-weight: 500; margin-right: 4px; }
+  .tag { display: inline-flex; align-items: center; gap: 5px; font-size: var(--fs-sub); padding: 4px 10px; border-radius: 20px; font-weight: 500; }
+  .tag-web, .tag-social, .tag-edm, .tag-line, .tag-sms, .tag-kol { background: rgba(62,74,114,0.08); color: var(--dusk); border: 1px solid rgba(62,74,114,0.25); }
+
+  /* ── TIMELINE ── */
+  .timeline { max-width: 1400px; margin: 0 auto; padding: 40px 40px 20px; }
+
+  .phase {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    border: 1px solid var(--ash);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px var(--shadow);
+    background: #fff;
+  }
+  .phase-sidebar {
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-right: 1px solid var(--ash);
+    color: var(--text-title);
+  }
+  /* 色階：開跑 → 熱銷 → 倒數 */
+  .phase-1 .phase-sidebar { background: linear-gradient(160deg, #f6ece0 0%, #eedcc6 100%); }
+  .phase-2 .phase-sidebar { background: linear-gradient(160deg, #c9d0e2 0%, #b3bdd6 100%); }
+  .phase-3 .phase-sidebar { background: linear-gradient(160deg, #4b2f40 0%, #2a1d2e 100%); color: var(--star); }
+
+  .phase-num { font-family: var(--font-en); font-size: var(--fs-sub); letter-spacing: 0.3em; opacity: 0.6; }
+  .phase-name { font-family: var(--font-serif); font-size: var(--fs-h2); font-weight: 600; line-height: 1.4; }
+  .phase-date { white-space: nowrap; font-size: var(--fs-sub); opacity: 0.85; letter-spacing: 0.03em; line-height: 1.6; }
+  .phase-theme { margin-top: 6px; font-size: var(--fs-sub); opacity: 0.9; font-family: var(--font-serif); }
+
+  .phase-content { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .channel { padding: 20px 18px; border-right: 1px solid var(--ash); }
+  .channel:last-child { border-right: none; }
+  .ch-header { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; }
+  .ch-icon { font-size: 14px; }
+  .ch-name { font-size: var(--fs-sub); font-weight: 600; letter-spacing: 0.06em; color: var(--text-title); }
+  .ch-items { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .ch-items li { font-size: var(--fs-body); color: var(--text-body); }
+  .ch-items li strong { color: var(--text-title); }
+  .ch-note {
+    margin-top: 10px; font-size: var(--fs-sub); color: var(--text-sub);
+    background: rgba(62,74,114,0.06); padding: 8px 10px; border-radius: 6px;
+  }
+  .send-badge {
+    display: inline-block; font-size: var(--fs-tag); padding: 2px 8px; border-radius: 10px;
+    background: var(--dusk); color: #fff; font-weight: 600; margin-bottom: 4px;
+  }
+  .kol-tag {
+    display: inline-block; font-size: var(--fs-tag); padding: 2px 8px; border-radius: 10px;
+    background: var(--dusk); color: #fff; margin-bottom: 4px;
+  }
+  .date-tag {
+    display: block; width: fit-content; font-size: var(--fs-tag); font-weight: 600; padding: 1px 8px; border-radius: 10px;
+    background: var(--dusk); color: #fff; margin-bottom: 3px; white-space: nowrap;
+  }
+  .muted { color: var(--text-sub); font-size: var(--fs-sub); }
+  .mt8 { margin-top: 8px; }
+  .mb8 { margin-bottom: 8px; }
+
+  /* ── TABLES ── */
+  .price-wrap { max-width: 1400px; margin: 0 auto; padding: 0 40px 20px; }
+  .price-card {
+    background: #fff; border: 1px solid var(--ash); border-radius: 12px;
+    box-shadow: 0 2px 12px var(--shadow); padding: 22px 24px; overflow-x: auto; margin-bottom: 20px;
+  }
+  .price-card h3 { font-family: var(--font-serif); font-size: var(--fs-h3); color: var(--text-title); margin-bottom: 4px; }
+  .price-card p.sub { font-size: var(--fs-sub); color: var(--text-sub); margin-bottom: 14px; }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: var(--fs-body); }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--ash); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  table.left th, table.left td { text-align: left; white-space: normal; }
+  thead th { font-weight: 600; color: var(--text-title); background: #f7f8fb; font-size: var(--fs-sub); }
+  td.hl { color: var(--text-accent); font-weight: 600; }
+  tr.group td { background: #fafbfd; color: var(--text-title); font-weight: 600; text-align: left; }
+
+  /* ── FOOTNOTES ── */
+  .footnotes {
+    max-width: 1400px; margin: 0 auto 60px; padding: 0 40px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .fn-card { background: #fff; border: 1px solid var(--ash); border-radius: 10px; padding: 20px 22px; box-shadow: 0 2px 10px var(--shadow); }
+  .fn-kol { border-left: 3px solid var(--dusk); }
+  .fn-tips { border-left: 3px solid var(--peach); }
+  .fn-card h3 { font-family: var(--font-serif); font-size: var(--fs-h3); margin-bottom: 10px; color: var(--text-title); }
+  .fn-card ul { list-style: none; }
+  .fn-card li { font-size: var(--fs-body); color: var(--text-body); padding-left: 14px; position: relative; margin-bottom: 6px; }
+  .fn-card li::before { content: '·'; position: absolute; left: 0; color: var(--peach); font-weight: 700; }
+  .fn-card li strong { color: var(--text-title); }
+
+  @media (max-width: 1100px) {
+    .phase { grid-template-columns: 1fr; }
+    .phase-sidebar { border-right: none; border-bottom: 1px solid var(--ash); }
+    .phase-content { grid-template-columns: repeat(3, 1fr); }
+    .channel { border-bottom: 1px solid var(--ash); }
+    .footnotes { grid-template-columns: 1fr 1fr; }
+    .offers-inner { grid-template-columns: 1fr 1fr; }
+    .ring { width: 100px; height: 100px; right: 30px; opacity: 0.6; }
+  }
+  @media (max-width: 680px) {
+    header { padding: 40px 22px 34px; }
+    .legend, .timeline, .price-wrap, .footnotes, .offers { padding-left: 16px; padding-right: 16px; }
+    .phase-content { grid-template-columns: 1fr; }
+    .channel { border-right: none; }
+    .footnotes { grid-template-columns: 1fr; }
+    .offers-inner { grid-template-columns: 1fr; }
+    .ring { top: 26px; transform: none; width: 70px; height: 70px; right: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="ring" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="75" cy="75" r="62" fill="none" stroke="#c9a45c" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="75" cy="75" r="48" fill="none" stroke="#c9a45c" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="75" cy="75" r="30" fill="#c9a45c" fill-opacity="0.16"/>
+    <text x="75" y="84" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="26" fill="#f0c58f">AJ</text>
+  </svg>
+  <div class="header-inner">
+    <div class="brand-label">AJOWAN 印茴 · Anniversary 2026</div>
+    <h1><em>2026 官網週年慶</em> 行銷流程規劃</h1>
+    <div class="golden-tagline">活動主軸：<strong>買越多越划算，滿額再送購物金與贈品</strong><br>全站任選折扣＋單方純精油即期品 7 折＋滿額贈，三段檔期用不同的重點導購</div>
+    <div class="header-meta">
+      <span>🗓 <strong>2026 / 11 / 07（六）～ 11 / 29（日）</strong></span>
+      <span>⏱ <strong>共 23 天</strong></span>
+      <span>🚚 <strong>799 免運</strong></span>
+      <span>🛒 <strong>官網 www.ajowan.tw</strong></span>
+    </div>
+  </div>
+</header>
+
+<div class="offers">
+  <div class="offers-inner">
+    <div class="offer"><div class="no">01</div><h3>滿額贈購物金與贈品</h3><p>滿 $1,200／$2,500／$3,500／$5,000 四個級距，購物金不累贈、贈品可累贈。</p></div>
+    <div class="offer"><div class="no">02</div><h3>全站任選折扣</h3><p>任選 1 入 95 折、2 入 9 折、3 入 85 折，組合商品不適用。</p></div>
+    <div class="offer"><div class="no">03</div><h3>單方純精油即期品 7 折</h3><p>特定即期品 7 折，可疊加以上優惠。</p></div>
+  </div>
+</div>
+
+<div class="legend">
+  <div class="legend-inner">
+    <span class="legend-title">通路標示</span>
+    <span class="tag tag-web">🌐 官網</span>
+    <span class="tag tag-social">📱 FB／IG</span>
+    <span class="tag tag-kol">🎙 KOL</span>
+    <span class="tag tag-edm">📧 EDM</span>
+    <span class="tag tag-line">💬 LINE 群發</span>
+    <span class="tag tag-sms">📩 簡訊</span>
+  </div>
+</div>
+
+<div class="timeline">
+
+  <!-- ═══ PHASE 1 ═══ -->
+  <div class="phase phase-1">
+    <div class="phase-sidebar">
+      <div class="phase-num">Phase 01</div>
+      <div class="phase-name">週年開跑期<br>全面導購</div>
+      <div class="phase-date">11/7（六）～11/13（五）<br>共 7 天</div>
+      <div class="phase-theme">「週年慶開跑，<br>買越多越划算」</div>
+    </div>
+    <div class="phase-content">
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🌐</span><span class="ch-name">官網</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/7（六）</span><strong>首頁與活動頁上線：</strong>換下現有七夕橫幅，放週年慶主視覺、任選折扣、滿額贈四個級距、799 免運</li>
+          <li><span class="date-tag">11/7（六）</span><strong>即期品專區：</strong>單方純精油特定即期品標示 7 折，商品頁註明「可疊加任選折扣」，並暫停原本的單方純精油與小矮人任選優惠</li>
+        </ul>
+        <div class="ch-note">💡 開跑第一週流量最集中，官網首頁只放一句話：「任選 3 入 85 折，滿額再送」，其餘規則收進活動頁，避免首頁資訊太多。</div>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">📱</span><span class="ch-name">FB / IG</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/7（六）</span><strong>FB 軟文（開跑）：</strong>官網週年慶開跑。任選 1 入 95 折、2 入 9 折、3 入 85 折，滿額再送購物金與贈品</li>
+          <li><span class="date-tag">11/9（一）</span><strong>FB 軟文（試算）：</strong>買 3 件到底省多少？以好好睡、解憂、勇氣滾珠油為例的試算圖卡</li>
+          <li><span class="date-tag">11/11（三）</span><strong>FB 軟文（即期品）：</strong>雙 11 單方純精油即期品 7 折，疊加任選折扣，限量清完為止</li>
+          <li><span class="date-tag">11/13（五）</span><strong>FB 軟文（贈品）：</strong>滿額贈實拍，馬年招財噴霧、單方純精油與自在沐浴（寫明到期日）</li>
+          <li><span class="date-tag">11/7（六）</span><strong>IG 限動：</strong>週年慶開跑貼圖，附官網連結</li>
+          <li><span class="date-tag">11/10（二）</span><strong>IG 限動（投票）：</strong>「你這次想入手哪一類？睡眠、情緒、居家、保養」，結果導向對應組合</li>
+          <li><span class="date-tag">11/12（四）</span><strong>IG 限動：</strong>滿額贈四個級距圖卡，提醒購物金不累贈、贈品可累贈</li>
+          <li><span class="date-tag">11/8（日）</span><strong>短影片：</strong>週年慶怎麼買最划算，30 秒看完折扣與贈品</li>
+        </ul>
+        <div class="ch-note">💡 贈品都是有效期壓力的品項，素材重點放「實拍」與「現在入手最划算」，避免寫成清庫存。</div>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🎙</span><span class="ch-name">KOL 排程</span></div>
+        <span class="kol-tag">開跑期暫無</span>
+        <p class="muted">開跑期以官網與自有通路為主。KOL 邀約與商品寄送在這一週完成，內容排在熱銷期上線（細節見下方 KOL 排程建議）。</p>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📧</span><span class="ch-name">EDM</span></div>
+        <div class="send-badge">第一次發送 11/7（六）</div>
+        <ul class="ch-items">
+          <li>主旨：官網週年慶開跑｜任選最低 85 折，滿額再送</li>
+          <li>內容：三大優惠總覽＋滿額贈級距＋即期品專區入口</li>
+        </ul>
+        <div class="ch-note">開跑當天上午發送。</div>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">💬</span><span class="ch-name">LINE 群發</span></div>
+        <div class="send-badge">第一次 11/7（六）</div>
+        <ul class="ch-items">
+          <li>週年慶開跑＋任選折扣圖卡＋官網連結</li>
+        </ul>
+        <div class="send-badge mt8">第二次 11/11（三）</div>
+        <ul class="ch-items">
+          <li>雙 11 即期品 7 折提醒＋連結</li>
+        </ul>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📩</span><span class="ch-name">簡訊</span></div>
+        <div class="send-badge">第一次 11/7（六）</div>
+        <ul class="ch-items">
+          <li>週年慶今天開跑，任選最低 85 折，滿額再送，點連結逛官網</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══ PHASE 2 ═══ -->
+  <div class="phase phase-2">
+    <div class="phase-sidebar">
+      <div class="phase-num">Phase 02</div>
+      <div class="phase-name">熱銷期<br>組合與口碑</div>
+      <div class="phase-date">11/14（六）～11/22（日）<br>共 9 天</div>
+      <div class="phase-theme">「挑好三件，<br>這個週年慶一次買齊」</div>
+    </div>
+    <div class="phase-content">
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🌐</span><span class="ch-name">官網</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/14（六）</span><strong>活動頁加入「3 件搭配推薦」：</strong>依睡眠、情緒、居家三種需求，各推一組湊 3 入 85 折的搭配</li>
+          <li><span class="date-tag">11/21（六）</span><strong>商品頁（口碑）：</strong>整理開跑兩週的顧客心得，放在活動頁</li>
+        </ul>
+        <div class="ch-note">💡 滿額贈級距在 $2,500 與 $3,500 之間最有空間，3 件搭配推薦刻意以湊到 $2,500 以上為目標。</div>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">📱</span><span class="ch-name">FB / IG</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/14（六）</span><strong>FB 軟文（搭配）：</strong>睡眠、情緒、居家三組「3 件搭配」，示範 85 折後實付金額</li>
+          <li><span class="date-tag">11/17（二）</span><strong>FB 軟文（即期品）：</strong>單方純精油即期品專題，哪幾支適合新手、怎麼用、疊加後多少錢</li>
+          <li><span class="date-tag">11/20（五）</span><strong>FB 軟文（心得）：</strong>香民週年慶入手清單與使用心得</li>
+          <li><span class="date-tag">11/15（日）</span><strong>IG 限動：</strong>搭配推薦輪播，附官網連結貼紙</li>
+          <li><span class="date-tag">11/18（三）</span><strong>IG 限動：</strong>贈品開箱，馬年招財噴霧、單方純精油與購物金如何使用</li>
+          <li><span class="date-tag">11/21（六）</span><strong>IG 限動：</strong>顧客心得截圖牆</li>
+          <li><span class="date-tag">11/16（一）</span><strong>短影片：</strong>單方純精油 3 種生活用法示範</li>
+        </ul>
+        <div class="ch-note">💡 熱銷期的內容從「折扣」轉為「怎麼搭」，用實拍與心得降低選擇壓力。</div>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🎙</span><span class="ch-name">KOL 排程</span></div>
+        <span class="kol-tag good">建議排入</span>
+        <p class="muted mb8"><strong>檔期：11/14～11/22</strong><br>此期間內容上線，導向官網週年慶活動頁。</p>
+        <p class="muted">不另設團購價，原因與人選見下方 KOL 排程建議。</p>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📧</span><span class="ch-name">EDM</span></div>
+        <div class="send-badge">第二次發送 11/16（一）</div>
+        <ul class="ch-items">
+          <li>主旨：這樣搭最划算｜週年慶 3 件搭配推薦</li>
+          <li>內容：三組搭配試算＋即期品專題＋贈品實拍</li>
+        </ul>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">💬</span><span class="ch-name">LINE 群發</span></div>
+        <div class="send-badge">第三次 11/20（五）</div>
+        <ul class="ch-items">
+          <li>搭配推薦圖卡＋香民心得＋官網連結</li>
+        </ul>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📩</span><span class="ch-name">簡訊</span></div>
+        <ul class="ch-items">
+          <li class="muted">暫無<br>（熱銷期不發簡訊，保留給倒數）</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══ PHASE 3 ═══ -->
+  <div class="phase phase-3">
+    <div class="phase-sidebar">
+      <div class="phase-num">Phase 03</div>
+      <div class="phase-name">最後倒數期<br>收單衝刺</div>
+      <div class="phase-date">11/23（一）～11/29（日）<br>共 7 天</div>
+      <div class="phase-theme">「最後 7 天，<br>折扣與贈品都到 11/29」</div>
+    </div>
+    <div class="phase-content">
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🌐</span><span class="ch-name">官網</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/23（一）</span><strong>首頁橫幅換成倒數：</strong>「週年慶最後 7 天」，倒數至 11/29 23:59</li>
+          <li><span class="date-tag">11/27（五）</span><strong>活動頁：</strong>置頂「剩 3 天」，即期品與贈品剩餘庫存同步標示</li>
+          <li><span class="date-tag">11/29（日）</span><strong>首頁橫幅：</strong>「今天最後一天」</li>
+        </ul>
+        <div class="ch-note">💡 倒數期不新增優惠，只提醒時間與庫存。贈品或即期品售完要當天更新頁面，避免客訴。</div>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">📱</span><span class="ch-name">FB / IG</span></div>
+        <ul class="ch-items">
+          <li><span class="date-tag">11/23（一）</span><strong>FB 軟文（倒數）：</strong>週年慶最後 7 天，三個優惠一次整理</li>
+          <li><span class="date-tag">11/26（四）</span><strong>FB 軟文（補貨清單）：</strong>留給自己和送人的 3 件搭配</li>
+          <li><span class="date-tag">11/27（五）</span><strong>FB 軟文（最後 3 天）：</strong>滿額贈級距再提醒，贈品庫存有限</li>
+          <li><span class="date-tag">11/29（日）</span><strong>FB 軟文（最後一天）：</strong>今晚 23:59 結束</li>
+          <li><span class="date-tag">11/24（二）</span><strong>IG 限動：</strong>倒數貼圖，每日更新剩餘天數</li>
+          <li><span class="date-tag">11/27（五）</span><strong>IG 限動：</strong>即期品與贈品剩餘庫存實況</li>
+          <li><span class="date-tag">11/29（日）</span><strong>IG 限動：</strong>最後一天，連續三則（早、午、晚）</li>
+        </ul>
+      </div>
+
+      <div class="channel">
+        <div class="ch-header"><span class="ch-icon">🎙</span><span class="ch-name">KOL 排程</span></div>
+        <span class="kol-tag">倒數期暫無</span>
+        <p class="muted">KOL 內容在熱銷期上線，倒數期不再新增，避免和官網倒數訊息重疊。若熱銷期成效好，可請 KOL 在 11/27 補一則限動提醒。</p>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📧</span><span class="ch-name">EDM</span></div>
+        <div class="send-badge">第三次發送 11/25（三）</div>
+        <ul class="ch-items">
+          <li>主旨：週年慶只剩 5 天｜你的購物車還在嗎</li>
+          <li>內容：優惠整理＋補貨清單＋贈品庫存提醒</li>
+        </ul>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">💬</span><span class="ch-name">LINE 群發</span></div>
+        <div class="send-badge">第四次 11/27（五）</div>
+        <ul class="ch-items">
+          <li>剩 3 天提醒＋連結</li>
+        </ul>
+        <div class="send-badge mt8">第五次 11/29（日）</div>
+        <ul class="ch-items">
+          <li>今天最後一天</li>
+        </ul>
+      </div>
+
+      <div class="channel channel-narrow">
+        <div class="ch-header"><span class="ch-icon">📩</span><span class="ch-name">簡訊</span></div>
+        <div class="send-badge">第二次 11/28（六）</div>
+        <ul class="ch-items">
+          <li>週年慶剩最後 2 天，任選最低 85 折，滿額再送</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══ 價格與規則 ═══ -->
+<div class="price-wrap">
+
+  <div class="price-card">
+    <h3>🎁 滿額贈對照</h3>
+    <p class="sub">購物金不累贈，只取該級距的金額（滿 $5,000 沒有購物金）；贈品可累贈。例如滿 $3,500，贈購物金 $200，不是 $350（企劃書範例寫「滿 $3,000」，與級距不符，疑似筆誤，此處改為 $3,500）。購物金發放與使用期限請在 Shopline 設定時一併確認。</p>
+    <table class="left">
+      <thead>
+        <tr><th>門檻</th><th>購物金</th><th>贈品</th><th>贈品市價</th><th>備註</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>滿 $1,200</td><td class="hl">$50</td><td>無贈品</td><td>—</td><td>只送購物金</td></tr>
+        <tr><td>滿 $2,500</td><td class="hl">$100</td><td>單方純精油（隨機，不挑味道）</td><td>—</td><td>隨機品項需先備好數量</td></tr>
+        <tr><td>滿 $3,500</td><td class="hl">$200</td><td>馬年招財噴霧＋單方純精油（累贈）</td><td>$520（招財噴霧）</td><td>招財噴霧為本級距新增贈品</td></tr>
+        <tr><td>滿 $5,000</td><td>無購物金</td><td>自在沐浴＋單方純精油（累贈）</td><td>$1,380（自在沐浴）</td><td>效期剩 10 個月，頁面與出貨卡都要寫到期日</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="price-card">
+    <h3>💰 任選折扣試算（以好好睡噴霧 30ml 單價 $780 為例）</h3>
+    <p class="sub">每 3 入為一循環：第 4 入起重新從 1 入計算（第 4 入 95 折、第 5 入 9 折、第 6 入 85 折，以此類推）。實際金額以 Shopline 結帳為準，單位：新台幣。</p>
+    <table>
+      <thead>
+        <tr><th>購買數量</th><th>折扣</th><th>原價合計</th><th>折後實付</th><th>平均每瓶</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1 入</td><td>95 折</td><td>$780</td><td class="hl">$741</td><td>$741</td></tr>
+        <tr><td>2 入</td><td>9 折</td><td>$1,560</td><td class="hl">$1,404</td><td>$702</td></tr>
+        <tr><td>3 入</td><td>85 折</td><td>$2,340</td><td class="hl">$1,989</td><td>$663</td></tr>
+        <tr><td>4 入</td><td>3 入 85 折＋1 入 95 折</td><td>$3,120</td><td class="hl">$2,730</td><td>$683</td></tr>
+        <tr><td>5 入</td><td>3 入 85 折＋2 入 9 折</td><td>$3,900</td><td class="hl">$3,393</td><td>$679</td></tr>
+        <tr><td>6 入</td><td>兩組 3 入 85 折</td><td>$4,680</td><td class="hl">$3,978</td><td>$663</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="price-card">
+    <h3>🌿 單方純精油即期品 7 折疊加試算</h3>
+    <p class="sub">官網目前已標示即期品 7 折。以下以官網現行價格為例，疊加順序假設為「即期品 7 折」後再乘任選折扣。</p>
+    <table>
+      <thead>
+        <tr><th>品項（5ml）</th><th>原價</th><th>即期品 7 折</th><th>再疊 95 折（1 入）</th><th>再疊 85 折（3 入）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>檸檬</td><td>$200</td><td>$140</td><td class="hl">$133</td><td class="hl">$119</td></tr>
+        <tr><td>有機茶樹</td><td>$280</td><td>$196</td><td class="hl">$186</td><td class="hl">$167</td></tr>
+        <tr><td>絲柏</td><td>$1,200</td><td>$840</td><td class="hl">$798</td><td class="hl">$714</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<div class="footnotes">
+
+  <div class="fn-card">
+    <h3>⚡ 活動規則與傳播主軸</h3>
+    <ul>
+      <li><strong>三個優惠分工：</strong>任選折扣拉高件數、滿額贈拉高客單、即期品吸引新客入門</li>
+      <li><strong>一句話版本：</strong>「任選 3 入 85 折，滿額再送」，社群、EDM、簡訊統一使用</li>
+      <li><strong>適用規則：</strong>即期品 7 折可疊加任選折扣；組合商品不適用任選折扣；滿額門檻以折後實付金額計算，文案寫「折後滿 $1,200」</li>
+    </ul>
+  </div>
+
+  <div class="fn-card">
+    <h3>📅 關鍵時間節點</h3>
+    <ul>
+      <li>11/7（六）開跑：首頁、活動頁、即期品專區上線，EDM、LINE、簡訊首發</li>
+      <li>11/11（三）雙 11：即期品與 LINE 提醒</li>
+      <li>11/14～11/22 熱銷期，KOL 內容上線</li>
+      <li>11/23（一）倒數期開始，首頁橫幅換倒數</li>
+      <li>11/27（五）剩 3 天，LINE 提醒；11/28（六）簡訊提醒</li>
+      <li>11/29（日）23:59 結束</li>
+      <li>11/30（一）撤下活動頁與橫幅，恢復單方純精油與小矮人長期任選優惠</li>
+    </ul>
+  </div>
+
+  <div class="fn-card">
+    <h3>⚙️ 系統設定清單（11/6 前完成）</h3>
+    <ul>
+      <li>全站任選折扣 1 入 95 折、2 入 9 折、3 入 85 折，每 3 入一循環（第 4 入起重新計算），排除組合商品</li>
+      <li>四個滿額贈級距：購物金不累贈、贈品可累贈</li>
+      <li>799 免運與滿額贈的先後順序</li>
+      <li>單方純精油即期品 7 折，確認可疊加任選折扣</li>
+      <li>暫停單方純精油與小矮人的長期任選優惠，並處理官網現有「任選優惠」字樣</li>
+      <li>首頁七夕橫幅，以及「加入會員贈購物金 $100」「LINE 領 $100 優惠券」是否在檔期內保留</li>
+    </ul>
+  </div>
+
+  <div class="fn-card fn-kol">
+    <h3>🎙 KOL 排程建議</h3>
+    <ul>
+      <li><strong>檔期 11/14～11/22：</strong>開跑期自有通路已在發聲，KOL 排中段補上「怎麼搭」的口碑</li>
+      <li><strong>不設團購價：</strong>官網 3 入已 85 折加滿額贈，再給更低價很難成立。改給專屬追蹤連結，由官網結帳</li>
+      <li><strong>類型與內容：</strong>生活風格或居家香氛類，做「週年慶入手清單」：挑 3 件、示範用法、算折後價</li>
+      <li><strong>邀約時程：</strong>11/9 前完成邀約，11/12 前寄出商品</li>
+    </ul>
+  </div>
+
+  <div class="fn-card fn-tips">
+    <h3>💡 行銷補充建議</h3>
+    <ul>
+      <li><strong>首頁精簡：</strong>橫幅只放最高折扣與滿額贈，詳細規則放活動頁</li>
+      <li><strong>標示效期：</strong>自在沐浴、馬年招財噴霧、隨機贈送的單方純精油與即期品都要寫效期，客服話術先備好</li>
+      <li><strong>標示限制：</strong>商品頁與素材註明「組合商品不適用任選折扣」</li>
+      <li><strong>每週回看數據：</strong>11/13 與 11/22 看各級距達成比例，決定倒數期加強哪一級</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
